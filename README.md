@@ -45,8 +45,5 @@ My interests include:
 ### Connect With Me
 
 - GitHub: https://github.com/kalinaet-100
-- LinkedIn: [Add your LinkedIn profile]
 
 ---
-
-*Always learning. Always building.*
